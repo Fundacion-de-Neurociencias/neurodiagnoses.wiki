@@ -33,12 +33,14 @@ Neurodiagnoses integrates multiple AI models to process multi-modal data:
 🔹 1. Probabilistic Diagnosis Model
 Predicts multiple possible diagnoses with confidence scores.
 Uses Random Forest, XGBoost, Bayesian Networks.
+
 🔹 2. Tridimensional Diagnosis Model
 Classification based on:
 Etiology (Genetic, Autoimmune, Prion, etc.)
 Molecular Biomarkers (CSF, EEG, PET markers)
 Neuroanatomoclinical Correlations (MRI, Functional Impairments)
 Uses CNNs for neuroimaging and transformers for clinical text processing.
+
 🔹 3. Neuroimaging & Biomarker Processing
 Feature extraction from MRI, PET, EEG.
 Graph-based learning for connectivity analysis.
