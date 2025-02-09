@@ -1,40 +1,79 @@
-# Welcome to Neurodiagnoses Wiki
-Neurodiagnoses is an open-source AI diagnostic framework for complex central nervous system (CNS) disorders. It integrates multi-modal biomarkers, neuroimaging, and AI-based annotation to improve precision diagnostics.
+Welcome to the Neurodiagnoses documentation hub. This project is an open-source AI-powered diagnostic framework for complex CNS disorders, integrating neuroimaging, biomarkers, clinical assessments, and AI-based annotation systems to improve precision diagnostics.
 
-This wiki serves as the comprehensive documentation hub for all contributors, researchers, and clinicians working on Neurodiagnoses.
+📌 About Neurodiagnoses
+Neurodiagnoses is a project promoted by the Fundación de Neurociencias, aiming to enhance diagnostic accuracy for neurodegenerative diseases, autoimmune encephalopathies, prion disorders, genetic syndromes, and other CNS pathologies.
 
-## 📌 Getting Started
-What is Neurodiagnoses?
-Neurodiagnoses is an AI-powered tool that enables structured and probabilistic CNS disease diagnosis by integrating genetic, molecular, imaging, and clinical data.
+The project provides two AI-assisted diagnostic systems:
 
-## How to Contribute?
-Develop AI models for biomarker-based and neuroimaging diagnostics.
-Help with data integration from EBRAINS, ADNI, GP2, PPMI, and other sources.
-Validate AI predictions with clinical expertise.
-📖 Read the [Contribution Guidelines](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/blob/main/docs/contributing.md).
+Probabilistic Diagnosis – Machine learning assigns probabilities to potential diagnoses.
+Tridimensional Diagnosis – Classification structured across etiology, molecular markers, and neuroanatomoclinical correlations.
+Neurodiagnoses operates within the EBRAINS infrastructure, ensuring secure, federated, and privacy-preserving AI integration.
 
-## 🏗 Project Structure
-Main Components
-AI Model Training – Machine learning and deep learning models to analyze biomarkers and neuroimaging data.
-Data Integration – Securely accessing and harmonizing datasets from EBRAINS and other sources.
-Tridimensional Diagnostic System – AI-assisted classification based on etiology, molecular markers, and neuroanatomical correlations.
-Clinical Decision Support – AI-generated structured reports for clinicians.
-Federated Learning – Secure training without direct data sharing across institutions.
-📂 Full documentation: [Workflow and Model Training](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/blob/main/docs/workflows.md).
-
-## 🚀 How to Use Neurodiagnoses
-1️⃣ Installation
-Clone the repository:
+🚀 Getting Started
+🔹 1. Clone the Repository
+bash
+Copiar
+Editar
 git clone https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses.git
-cd Neurodiagnoses
+🔹 2. Install Dependencies
+bash
+Copiar
+Editar
 pip install -r requirements.txt
-2️⃣ Running an AI Model
-To test a diagnosis model:
+🔹 3. Run an AI Model
+bash
+Copiar
+Editar
 python predict.py --input patient_data.csv --model tridimensional
-3️⃣ Accessing EBRAINS Data
-Follow the instructions in [data_integration.md](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/blob/main/docs/data_integration.md) to download clinical datasets.
+For more details, visit the [Installation Guide](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Installation-Guide).
 
-## 🔗 Key Resources
+🧠 AI Model Framework
+Neurodiagnoses integrates multiple AI models to process multi-modal data:
+
+🔹 1. Probabilistic Diagnosis Model
+Predicts multiple possible diagnoses with confidence scores.
+Uses Random Forest, XGBoost, Bayesian Networks.
+🔹 2. Tridimensional Diagnosis Model
+Classification based on:
+Etiology (Genetic, Autoimmune, Prion, etc.)
+Molecular Biomarkers (CSF, EEG, PET markers)
+Neuroanatomoclinical Correlations (MRI, Functional Impairments)
+Uses CNNs for neuroimaging and transformers for clinical text processing.
+🔹 3. Neuroimaging & Biomarker Processing
+Feature extraction from MRI, PET, EEG.
+Graph-based learning for connectivity analysis.
+SHAP-based explainability tools.
+More details available in the [AI Models Documentation](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Models).
+
+📊 Data Integration
+Neurodiagnoses operates with harmonized, multi-source data from:
+
+Public Databases: ADNI, PPMI, GP2, Enroll-HD, UK Biobank.
+EBRAINS Medical Informatics Platform (MIP).
+Federated Learning Techniques to ensure data privacy.
+For more details, visit [Data Integration](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Data-Integration).
+
+💡 How to Contribute
+🔹 1. Join the Project
+Join EBRAINS Collaboratory: [Collaboration Portal](https://wiki.ebrains.eu/bin/view/Collabs/neurodiagnoses/)
+Discuss ideas in GitHub Discussions: [Project Forum](https://github.com/Fundacion-de-Neurociencias/neurodiagnoses/discussions)
+🔹 2. Contribute to the Code
+Browse Open Issues: [GitHub Issues](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/issues)
+Submit Pull Requests for model improvements.
+🔹 3. Research Collaboration
+Upload new biomarker datasets, neuroimaging data, or clinical case studies.
+Enhance diagnostic accuracy through AI model training.
+For details, visit the [Contribution Guide](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Contributing).
+
+📑 Documentation Index
+📌 [Installation Guide](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Installation-Guide)
+📌 [AI Models](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Models)
+📌 [Data Integration](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Data-Integration)
+📌 [Workflow](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Workflow)
+📌 [Contributing](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/wiki/Contributing)
+
+🔗 Useful Links
 GitHub Repository: [Neurodiagnoses on GitHub](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses)
 EBRAINS Collaboratory: [Neurodiagnoses on EBRAINS](https://wiki.ebrains.eu/bin/view/Collabs/neurodiagnoses/)
-Forum & Discussions: [GitHub Discussions](https://github.com/Fundacion-de-Neurociencias/Neurodiagnoses/discussions)
+Fundación de Neurociencias: [FNeurociencias.org](https://www.fneurociencias.org/)
+📩 Contact Us: [info@neurodiagnoses.com](mailto:info@neurodiagnoses.com)
